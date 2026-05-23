@@ -16,6 +16,7 @@ class DatabaseSeeder extends Seeder
         $this->call([
             CatedraticoSeeder::class,
             CursoSeeder::class,
+            AlumnoSeeder::class,
         ]);
     }
 }

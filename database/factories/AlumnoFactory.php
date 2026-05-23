@@ -23,9 +23,9 @@ class AlumnoFactory extends Factory
             'email'=>$this->faker->unique()->safeEmail(),
             'telefono'=>$this->faker->phoneNumber(),
             'fecha_nacimiento'=>$this->faker->date(),
-            'carrera'=>$this->faker->randomElement(['Ingeniería en Sistemas', 'Ingeniería Civil', 'Administración de Empresas']),
+            'carrera'=>$this->faker->randomElement(['Ingeniería en Sistemas', 'Ingeniería Civil', 'Administración de Empresas', 'Medicina', 'Derecho']),
             'semestre'=>$this->faker->numberBetween(1,12),
-            'estado'=>$this->faker->randomElement(['Activo','Inactivo','Graduado','Suspendido']),
+            'estado'=>$this->faker->randomElement(['activo','inactivo','graduado','suspendido']),
         ];
     }
 }

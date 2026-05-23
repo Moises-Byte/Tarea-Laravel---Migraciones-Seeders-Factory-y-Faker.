@@ -18,12 +18,7 @@ class CursoFactory extends Factory
     {
         return [
             'catedratico_id' => \App\Models\Catedratico::inRandomOrder()->first()->id,
-            'nombre'         => fake()->randomElement([
-                    'Matemáticas', 'Física', 'Química', 'Biología',
-                    'Historia', 'Geografía', 'Inglés', 'Español',
-                    'Programación', 'Base de Datos', 'Redes',
-                    'Estadística', 'Cálculo', 'Álgebra', 'Contabilidad',
-                ]) . ' ' . fake()->randomElement(['I', 'II', 'III', 'IV', 'V']),
+            'nombre'         => fake()->words(2, true),
             'codigo'         => fake()->unique()->bothify('CUR-####'),
             'creditos'       => fake()->numberBetween(1, 5),
         ];
